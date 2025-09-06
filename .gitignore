@@ -1,0 +1,12 @@
+# Ignore Node.js dependency folders
+/client-vue/node_modules
+/client-angular/node_modules
+
+# Ignore build output
+/client-vue/dist
+/client-angular/dist
+
+# Ignore IDE and OS files
+.idea/
+.vscode/
+*.DS_Store
